@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "camino-rest",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "94508d01-4d7f-42b1-add9-2282abf7c8db",
+			"database_name": "camino"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
